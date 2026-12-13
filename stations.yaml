@@ -502,3 +502,46 @@ banks:
         name: "KQSM Fayetteville AR"
         type: stream
         url: "https://18493.live.streamtheworld.com/KQSMFMAAC_SC"
+  9:
+    name: "Christmas"
+    stations:
+      0:
+        name: "KOSI 101.1 - Denver"
+        type: stream
+        url: "https://bonneville.cdnstream1.com/2709_48.aac"
+      1:
+        name: "Lite FM 106.7 - New York"
+        type: stream
+        url: "https://stream.revma.ihrhls.com/zc1477"
+      2:
+        name: "Magic 106.7 - Boston"
+        type: stream
+        url: "https://live.amperwave.net/direct/audacy-wmjxfmaac-imc"
+      3:
+        name: "Christmas Radio - Portsmouth"
+        type: stream
+        url: "https://christmasradio.christmasradiogroup.com?platform=website"
+      4:
+        name: "Heart Xmas - UK"
+        type: stream
+        url: "https://media-ssl.musicradio.com/HeartXmas"
+      5:
+        name: "Classic FM Christmas - London"
+        type: stream
+        url: "https://media-ssl.musicradio.com/ClassicFMXmas"
+      6:
+        name: "Cherie FM - Paris"
+        type: stream
+        url: "https://streaming.nrjaudio.fm/ouuku85n3nje"
+      7:
+        name: "RFM - Paris"
+        type: stream
+        url: "https://rfm.lmn.fm/rfm-live/playlist.m3u8"
+      8:
+        name: "98.6 Charivari - Nuremberg"
+        type: stream
+        url: "https://frontend.streamonkey.net/fhn-986charivari/stream/mp3?aggregator=webseite"
+      9:
+        name: "RTL Radio - Germany"
+        type: stream
+        url: "https://stream.rtlradio.de/rtl-de-national/mp3-192/"
